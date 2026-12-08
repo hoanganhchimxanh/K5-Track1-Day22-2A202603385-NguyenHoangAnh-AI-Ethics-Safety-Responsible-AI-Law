@@ -4,4 +4,5 @@ Ghi rõ việc AI làm, bạn làm và bạn đã kiểm lại thế nào. Khôn
 
 | Việc | AI làm gì? | Bạn làm gì? | Đã kiểm lại và sửa thế nào? |
 |---|---|---|---|
-| <!-- Điền --> | | | |
+| Tạo prompt tìm nguồn & gợi ý case | Viết prompt tìm nguồn cho ngành Content creator và gợi ý 5 sự cố có thật kèm nguồn gốc (Reuters, The Verge, Getty Images, Google Blog) | Chọn 3 case phù hợp (Getty Images kiện Stability AI, deepfake Taylor Swift trên X, tranh cãi giọng nói "Sky" của OpenAI) | Tự kiểm tra yêu cầu số liệu của Rubric; xếp 2 case có số liệu rõ ràng (>12 triệu ảnh, 47 triệu lượt xem) vào Case 1 và Case 2, xếp case giọng nói "Sky" (không có số liệu định lượng thiệt hại) vào Case 3 |
+| Điền khung Brief Case & Harm Map | Hỗ trợ sắp xếp thông tin nguồn vào mẫu 7 mục Brief Case và 11 trường Harm Map cho 3 case | Đọc lại, tự mở kiểm tra từng đường dẫn nguồn gốc và đối chiếu số liệu, nhận định cá nhân trước khi nộp | Đã đối chiếu tiêu đề bài báo, ngày đăng, số liệu (>12 triệu ảnh từ đơn kiện 1:23-cv-00135 và 47 triệu lượt xem từ Reuters), giữ nguyên `Chưa đủ dữ liệu để đánh giá` cho các trường thiếu số liệu (Probability, Frequency) |
